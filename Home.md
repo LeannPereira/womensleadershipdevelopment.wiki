@@ -17,3 +17,9 @@ Facebook, Airbnb, Uber, and the Struggle To Do the Right Thing
 FASTCOMPANY, APRIL 11. 2017
 ROBERT SAFIAN
 https://www.fastcompany.com/40397294/facebook-airbnb-uber-and-the-struggle-to-do-the-right-thing
+
+SUSTAINING LEADERSHIP
+In Praise of the Incomplete Leader
+Deborah AnconaThomas W. MaloneWanda J. OrlikowskiPeter M. Senge
+FROM THE FEBRUARY 2007 ISSUE
+https://hbr.org/2007/02/in-praise-of-the-incomplete-leader
