@@ -1,4 +1,4 @@
-Welcome to the womensleadershipdevelopment wiki! Here are links to some reading that supports women's leadership development.
+Welcome to the womensleadershipdevelopment wiki! Here are links to some reading to supports women's leadership development initiatives.
 
 LEADERSHIP
 The Authenticity Paradox
