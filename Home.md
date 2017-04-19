@@ -8,6 +8,12 @@ https://hbr.org/2015/01/the-authenticity-paradox
 
 GENDER
 Women Rising: The Unseen Barriers
-Herminia IbarraRobin J. ElyDeborah M. Kolb
+Herminia Ibarra, Robin J. Ely, Deborah M. Kolb
 FROM THE SEPTEMBER 2013 ISSUE
 https://hbr.org/2013/09/women-rising-the-unseen-barriers
+
+SOCIAL RESPONSIBILITY IN BUSINESS 
+Facebook, Airbnb, Uber, and the Struggle To Do the Right Thing
+FASTCOMPANY, APRIL 11. 2017
+ROBERT SAFIAN
+https://www.fastcompany.com/40397294/facebook-airbnb-uber-and-the-struggle-to-do-the-right-thing
