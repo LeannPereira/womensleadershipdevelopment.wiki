@@ -23,3 +23,8 @@ In Praise of the Incomplete Leader
 Deborah AnconaThomas W. MaloneWanda J. OrlikowskiPeter M. Senge
 FROM THE FEBRUARY 2007 ISSUE
 https://hbr.org/2007/02/in-praise-of-the-incomplete-leader
+
+5 Misconceptions About Networking
+Herminia Ibarra
+APRIL 18, 2016
+https://hbr.org/2016/04/5-misconceptions-about-networking
