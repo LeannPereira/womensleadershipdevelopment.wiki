@@ -12,6 +12,12 @@ Herminia Ibarra, Robin J. Ely, Deborah M. Kolb
 FROM THE SEPTEMBER 2013 ISSUE
 https://hbr.org/2013/09/women-rising-the-unseen-barriers
 
+What Do Women Leaders Have in Common?
+Besides being women and leaders, that is
+SHARMILLA GANESAN  AUG 17, 2016   BUSINESS
+https://www.theatlantic.com/business/archive/2016/08/what-do-women-leaders-have-in-common/492656/?utm_source=twb
+
+
 SOCIAL RESPONSIBILITY IN BUSINESS 
 Facebook, Airbnb, Uber, and the Struggle To Do the Right Thing
 FASTCOMPANY, APRIL 11. 2017
@@ -28,3 +34,8 @@ https://hbr.org/2007/02/in-praise-of-the-incomplete-leader
 Herminia Ibarra
 APRIL 18, 2016
 https://hbr.org/2016/04/5-misconceptions-about-networking
+
+You Need to Practice Being Your Future Self
+Peter Bregman
+MARCH 28, 2016
+https://hbr.org/2016/03/you-need-to-practice-being-your-future-self
