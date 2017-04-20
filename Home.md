@@ -27,7 +27,7 @@ Peter Bregman
 MARCH 28, 2016
 https://hbr.org/2016/03/you-need-to-practice-being-your-future-self
 
-**SOCIAL RESPONSIBILITY IN BUSINESS **
+**SOCIAL RESPONSIBILITY IN BUSINESS**
 Facebook, Airbnb, Uber, and the Struggle To Do the Right Thing
 FASTCOMPANY, APRIL 11. 2017
 ROBERT SAFIAN
