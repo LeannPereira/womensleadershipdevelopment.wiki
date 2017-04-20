@@ -1,12 +1,12 @@
 Welcome to the womensleadershipdevelopment wiki! Here are links to some reading to supports women's leadership development initiatives.
 
-LEADERSHIP
+**LEADERSHIP**
 The Authenticity Paradox
 Herminia Ibarra
 FROM THE JANUARY–FEBRUARY 2015 ISSUE
 https://hbr.org/2015/01/the-authenticity-paradox
 
-GENDER
+**GENDER**
 Women Rising: The Unseen Barriers
 Herminia Ibarra, Robin J. Ely, Deborah M. Kolb
 FROM THE SEPTEMBER 2013 ISSUE
@@ -27,13 +27,13 @@ Peter Bregman
 MARCH 28, 2016
 https://hbr.org/2016/03/you-need-to-practice-being-your-future-self
 
-SOCIAL RESPONSIBILITY IN BUSINESS 
+**SOCIAL RESPONSIBILITY IN BUSINESS **
 Facebook, Airbnb, Uber, and the Struggle To Do the Right Thing
 FASTCOMPANY, APRIL 11. 2017
 ROBERT SAFIAN
 https://www.fastcompany.com/40397294/facebook-airbnb-uber-and-the-struggle-to-do-the-right-thing
 
-SUSTAINING LEADERSHIP
+**SUSTAINING LEADERSHIP**
 In Praise of the Incomplete Leader
 Deborah AnconaThomas W. MaloneWanda J. OrlikowskiPeter M. Senge
 FROM THE FEBRUARY 2007 ISSUE
